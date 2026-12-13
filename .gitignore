@@ -6,3 +6,4 @@ out/
 
 # Phase III: the real secrets file (only .env.example is committed)
 .env
+.~lock*
