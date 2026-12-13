@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+out/
+*.db
+.env
+.git/
+postman/
+docs/

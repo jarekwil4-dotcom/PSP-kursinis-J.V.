@@ -1,0 +1,8 @@
+target/
+*.db
+.idea/
+*.iml
+out/
+
+# Phase III: the real secrets file (only .env.example is committed)
+.env
